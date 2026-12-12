@@ -35,7 +35,7 @@ hl.config({
     shadow = {
       enabled = true,
       range = 20,
-      render_power = 6,
+      render_power = 4,
       offset = "2 2",
       color = activeShadowColor,
       color_inactive = inactiveShadowColor,
